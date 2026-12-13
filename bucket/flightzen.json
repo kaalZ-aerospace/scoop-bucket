@@ -1,13 +1,13 @@
 {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "description": "Spacecraft packet dictionaries as code: lint, decode, diff and explain CCSDS packets",
     "homepage": "https://github.com/kaalZ-aerospace/flightzen",
     "license": "Apache-2.0",
     "notes": "Shell completions: flightzen completions powershell",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kaalZ-aerospace/flightzen/releases/download/v0.2.0/flightzen-x86_64-pc-windows-msvc.zip",
-            "hash": "28f9f4fd5daac62f8a8890b982e3bd14c4a884da41b40aa633ccc9ca9e39b461"
+            "url": "https://github.com/kaalZ-aerospace/flightzen/releases/download/v0.2.1/flightzen-x86_64-pc-windows-msvc.zip",
+            "hash": "d046873ffb7347da5de38a51a5c3cd2279e7b134cf0518379f2c3066771c5cc7"
         }
     },
     "bin": "flightzen.exe",
